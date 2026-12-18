@@ -5,7 +5,7 @@ var speed = 609
 func _process(delta):
 	position.y += speed * delta
 	if position.y > get_viewport_rect().size.y + 45:
-		queue_free()
+		free()
 
 func areaEntered(area):
 	if area.is_in_group("player"):
