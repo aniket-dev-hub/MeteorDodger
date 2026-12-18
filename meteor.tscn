@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dpk7lgvh0qun8"]
+
+[ext_resource type="Script" uid="uid://bk7u0063d56cb" path="res://meteor.gd" id="1_n51xl"]
+[ext_resource type="Texture2D" uid="uid://crevmrmjid5yu" path="res://assets/meteor.png" id="2_ohe0j"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_b27kk"]
+radius = 15.0
+
+[node name="meteor" type="Area2D" unique_id=1515237635]
+script = ExtResource("1_n51xl")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=299488815]
+texture = ExtResource("2_ohe0j")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1473729121]
+shape = SubResource("CircleShape2D_b27kk")
+
+[connection signal="area_entered" from="." to="." method="areaEntered"]
