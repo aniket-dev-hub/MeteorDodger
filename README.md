@@ -8,7 +8,7 @@
 
 ### SCREENSHOTS:
 
-<img width="600" height="600" alt="MeteorDodger" src="[https://github.com/user-attachments/assets/c9c16c52-0ad3-4d14-b2f4-e63ad740e40d](https://github.com/aniket-dev-hub/MeteorDodger/blob/main/assets/zine%20cover%20-%20MeteorDodger.png)" />
+<img width="600" height="600" alt="MeteorDodger" src="assets/zine cover - MeteorDodger.png" />
 
 
 ## How to run?
