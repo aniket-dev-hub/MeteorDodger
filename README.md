@@ -8,7 +8,7 @@
 
 ### SCREENSHOTS:
 
-<img width="600" height="600" alt="MeteorDodger" src="assets/zine cover - MeteorDodger.png" />
+<img width="1152" height="648" alt="MeteorDodger" src="assets/zine cover - MeteorDodger.png" />
 
 
 ## How to run?
