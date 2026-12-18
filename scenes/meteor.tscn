@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dpk7lgvh0qun8"]
 
-[ext_resource type="Script" uid="uid://bk7u0063d56cb" path="res://meteor.gd" id="1_n51xl"]
+[ext_resource type="Script" uid="uid://bk7u0063d56cb" path="res://scripts/meteor.gd" id="1_n51xl"]
 [ext_resource type="Texture2D" uid="uid://crevmrmjid5yu" path="res://assets/meteor.png" id="2_ohe0j"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_b27kk"]

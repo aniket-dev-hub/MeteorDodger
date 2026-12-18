@@ -1,6 +1,6 @@
 extends Node2D
 
-const meteorScene = preload("res://meteor.tscn")
+const meteorScene = preload("res://scenes/meteor.tscn")
 
 var spawnInterval = 0.2
 var timer = 0
